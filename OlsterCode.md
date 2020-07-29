@@ -12,3 +12,6 @@ Selecciona un folder sobre el cual trabajar de la siguiente manera
 ***
 Tendras ahora la ruta en la que te encuentras puesta en la parte superior
 ![imagen](https://github.com/Olivers11/Images/blob/master/img5.png)
+***
+Listo! Podras Comenzar a programar...
+![imagen](https://github.com/Olivers11/Images/blob/master/funcionando.png)
